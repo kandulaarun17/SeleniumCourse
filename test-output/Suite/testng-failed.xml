@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="instances" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="instances" name="Test(failed)">
+    <classes>
+      <class name="parallel.ByInstances">
+        <methods>
+          <include name="verifyBtn"/>
+          <include name="tearDown"/>
+          <include name="verifyTitle"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- parallel.ByInstances -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
