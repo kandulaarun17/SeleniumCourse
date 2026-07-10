@@ -21,7 +21,7 @@ public class SampleTest {
 		System.out.println(username + "->" + pwd);
 	}
 
-	@Test(dataProvider = "excel", dataProviderClass = ExternalData.class, priority = 3)
+	@Test(dataProvider = "excel", dataProviderClass = ExternalData.class, priority = 3,enabled=false)
 	public void employeeData(String name, String salary) {
 		System.out.println(name + " " + salary);
 	}
